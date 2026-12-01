@@ -15,7 +15,7 @@
 | ✅ Responsive Web Design | freeCodeCamp | Nov 2026 | [View](https://freecodecamp.org/certification/eprieto/responsive-web-design-v9) |
 | ✅ JavaScript Algorithms & Data Structures | freeCodeCamp | Nov 2026 | [View](https://freecodecamp.org/certification/eprieto/javascript-v9) |
 | ✅ Front-End Development Libraries | freeCodeCamp | Nov 2026 | [View](https://www.freecodecamp.org/certification/eprieto/front-end-development-libraries-v9) |
-| ✅ Python | freeCodeCamp | Nov 2026 | [View](https://www.freecodecamp.org/certification/eprieto/python-v9) |
+| ✅ Python | freeCodeCamp | Dec 2026 | [View](https://www.freecodecamp.org/certification/eprieto/python-v9) |
 | 🟡 Relational Databases | freeCodeCamp | In progress | — |
 
 ---
