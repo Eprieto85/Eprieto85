@@ -26,6 +26,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
+| [freecodecamp-backend](https://github.com/Eprieto85/freecodecamp-backend) | Back-End Development and APIs (in progress): Node.js, Express, REST APIs, WebSockets and authentication projects. | Node.js, Express |
 | [freecodecamp-relational-databases](https://github.com/Eprieto85/freecodecamp-relational-databases) · [live](https://eprieto85.github.io/freecodecamp-relational-databases/) | 5 certification projects + workshops. Real SQL runs on PostgreSQL in the browser (PGlite) with a "Client view" app. EN/ES/FR. | PostgreSQL, Bash, Git, JS |
 | [freecodecamp-python](https://github.com/Eprieto85/freecodecamp-python) · [live](https://eprieto85.github.io/freecodecamp-python/) | 42 exercises run live in the browser (Pyodide). EN/ES/FR. | Python |
 | [freecodecamp-front-end-libraries](https://github.com/Eprieto85/freecodecamp-front-end-libraries) | 5 certification projects + workshops with React, TypeScript and Tailwind. EN/ES/FR. | React, TypeScript, CSS |
